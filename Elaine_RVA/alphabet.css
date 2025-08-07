@@ -1,0 +1,69 @@
+.header_3{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+}
+.ready{
+    width: 100%;
+    font-family: Protest Strike;
+    font-weight: 400;
+    font-size: 4rem;
+    margin-left: 2rem;
+}
+.back_wrap{
+    display: flex;
+    justify-content: center;
+    width: 10rem;
+    background: rgba(127, 127, 127, 0.2);
+    font-family:Poppins ;
+    font-weight: 400;
+    font-size: 2.2rem;
+    margin-right: 2rem;
+    border-radius: 10px;
+}
+.american{
+    font-family: Prompt;
+    font-weight: 400;
+    font-size: 3rem;
+    margin: 0;
+}
+.sign_alphabetical{
+    font-family: Poppins;
+    font-weight: 800;
+    font-size: 8rem;
+    margin: 0;
+}
+.sign_img{
+    padding-top: 5rem;
+}
+.last_wrap_3{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+}
+.ready_img{
+    display: flex;
+    font-family:Protest Strike ;
+    font-weight: 400;
+    font-size: 2.5rem;
+}
+.ACTIVITY{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20rem;
+    height: 5rem;
+    background: rgba(61, 61, 61, 0.5);
+    background: rgba(127, 127, 127, 0.2);
+    border-radius: 20px;
+    font-family: Protest Strike;
+    font-weight: 400;
+    font-size :2.5rem; 
+    margin-right: 2rem;
+    margin-top: 5rem;
+}
+
